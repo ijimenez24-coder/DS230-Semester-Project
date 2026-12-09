@@ -1,0 +1,721 @@
+series,year,period,periodName,value
+Finance and Insurance,2025,M12,December,6758.0 
+Finance and Insurance,2025,M11,November,6746.9 
+Finance and Insurance,2025,M10,October,6741.1 
+Finance and Insurance,2025,M09,September,6730.0 
+Finance and Insurance,2025,M08,August,6752.7 
+Finance and Insurance,2025,M07,July,6781.6 
+Finance and Insurance,2025,M06,June,6752.0 
+Finance and Insurance,2025,M05,May,6722.5 
+Finance and Insurance,2025,M04,April,6716.1 
+Finance and Insurance,2025,M03,March,6723.6 
+Finance and Insurance,2025,M02,February,6724.0 
+Finance and Insurance,2025,M01,January,6722.0 
+Finance and Insurance,2024,M12,December,6744.2 
+Finance and Insurance,2024,M11,November,6730.1 
+Finance and Insurance,2024,M10,October,6712.3 
+Finance and Insurance,2024,M09,September,6702.5 
+Finance and Insurance,2024,M08,August,6728.9 
+Finance and Insurance,2024,M07,July,6738.6 
+Finance and Insurance,2024,M06,June,6718.9 
+Finance and Insurance,2024,M05,May,6673.2 
+Finance and Insurance,2024,M04,April,6667.5 
+Finance and Insurance,2024,M03,March,6667.4 
+Finance and Insurance,2024,M02,February,6670.4 
+Finance and Insurance,2024,M01,January,6681.7 
+Finance and Insurance,2023,M12,December,6725.4 
+Finance and Insurance,2023,M11,November,6716.1 
+Finance and Insurance,2023,M10,October,6718.7 
+Finance and Insurance,2023,M09,September,6707.2 
+Finance and Insurance,2023,M08,August,6750.3 
+Finance and Insurance,2023,M07,July,6763.5 
+Finance and Insurance,2023,M06,June,6745.5 
+Finance and Insurance,2023,M05,May,6708.1 
+Finance and Insurance,2023,M04,April,6699.7 
+Finance and Insurance,2023,M03,March,6690.5 
+Finance and Insurance,2023,M02,February,6690.0 
+Finance and Insurance,2023,M01,January,6698.9 
+Finance and Insurance,2022,M12,December,6731.7 
+Finance and Insurance,2022,M11,November,6724.0 
+Finance and Insurance,2022,M10,October,6717.6 
+Finance and Insurance,2022,M09,September,6673.7 
+Finance and Insurance,2022,M08,August,6712.0 
+Finance and Insurance,2022,M07,July,6717.5 
+Finance and Insurance,2022,M06,June,6690.4 
+Finance and Insurance,2022,M05,May,6651.8 
+Finance and Insurance,2022,M04,April,6658.2 
+Finance and Insurance,2022,M03,March,6633.6 
+Finance and Insurance,2022,M02,February,6629.1 
+Finance and Insurance,2022,M01,January,6600.2 
+Finance and Insurance,2021,M12,December,6631.7 
+Finance and Insurance,2021,M11,November,6605.6 
+Finance and Insurance,2021,M10,October,6581.0 
+Finance and Insurance,2021,M09,September,6546.4 
+Finance and Insurance,2021,M08,August,6563.2 
+Finance and Insurance,2021,M07,July,6556.3 
+Finance and Insurance,2021,M06,June,6525.6 
+Finance and Insurance,2021,M05,May,6500.3 
+Finance and Insurance,2021,M04,April,6504.9 
+Finance and Insurance,2021,M03,March,6506.7 
+Finance and Insurance,2021,M02,February,6503.5 
+Finance and Insurance,2021,M01,January,6505.5 
+Finance and Insurance,2020,M12,December,6529.3 
+Finance and Insurance,2020,M11,November,6519.4 
+Finance and Insurance,2020,M10,October,6503.4 
+Finance and Insurance,2020,M09,September,6480.9 
+Finance and Insurance,2020,M08,August,6495.0 
+Finance and Insurance,2020,M07,July,6488.4 
+Finance and Insurance,2020,M06,June,6477.1 
+Finance and Insurance,2020,M05,May,6451.9 
+Finance and Insurance,2020,M04,April,6449.8 
+Finance and Insurance,2020,M03,March,6498.2 
+Finance and Insurance,2020,M02,February,6498.0 
+Finance and Insurance,2020,M01,January,6476.2 
+Finance and Insurance,2019,M12,December,6494.7 
+Finance and Insurance,2019,M11,November,6483.5 
+Finance and Insurance,2019,M10,October,6470.7 
+Finance and Insurance,2019,M09,September,6448.5 
+Finance and Insurance,2019,M08,August,6475.9 
+Finance and Insurance,2019,M07,July,6475.0 
+Finance and Insurance,2019,M06,June,6435.5 
+Finance and Insurance,2019,M05,May,6397.8 
+Finance and Insurance,2019,M04,April,6389.7 
+Finance and Insurance,2019,M03,March,6386.4 
+Finance and Insurance,2019,M02,February,6377.7 
+Finance and Insurance,2019,M01,January,6364.9 
+Finance and Insurance,2018,M12,December,6394.8 
+Finance and Insurance,2018,M11,November,6386.0 
+Finance and Insurance,2018,M10,October,6371.8 
+Finance and Insurance,2018,M09,September,6351.0 
+Finance and Insurance,2018,M08,August,6371.7 
+Finance and Insurance,2018,M07,July,6372.8 
+Finance and Insurance,2018,M06,June,6358.3 
+Finance and Insurance,2018,M05,May,6311.3 
+Finance and Insurance,2018,M04,April,6287.4 
+Finance and Insurance,2018,M03,March,6285.8 
+Finance and Insurance,2018,M02,February,6287.6 
+Finance and Insurance,2018,M01,January,6266.5 
+Finance and Insurance,2017,M12,December,6291.0 
+Finance and Insurance,2017,M11,November,6280.1 
+Finance and Insurance,2017,M10,October,6278.7 
+Finance and Insurance,2017,M09,September,6275.4 
+Finance and Insurance,2017,M08,August,6301.0 
+Finance and Insurance,2017,M07,July,6304.1 
+Finance and Insurance,2017,M06,June,6281.2 
+Finance and Insurance,2017,M05,May,6240.6 
+Finance and Insurance,2017,M04,April,6229.2 
+Finance and Insurance,2017,M03,March,6225.7 
+Finance and Insurance,2017,M02,February,6217.6 
+Finance and Insurance,2017,M01,January,6217.8 
+Finance and Insurance,2016,M12,December,6225.0 
+Finance and Insurance,2016,M11,November,6193.7 
+Finance and Insurance,2016,M10,October,6184.4 
+Finance and Insurance,2016,M09,September,6167.5 
+Finance and Insurance,2016,M08,August,6189.7 
+Finance and Insurance,2016,M07,July,6182.2 
+Finance and Insurance,2016,M06,June,6159.1 
+Finance and Insurance,2016,M05,May,6117.7 
+Finance and Insurance,2016,M04,April,6104.1 
+Finance and Insurance,2016,M03,March,6095.9 
+Finance and Insurance,2016,M02,February,6080.0 
+Finance and Insurance,2016,M01,January,6078.0 
+Arts and Entertainment,2025,M12,December,2514.6 
+Arts and Entertainment,2025,M11,November,2541.5 
+Arts and Entertainment,2025,M10,October,2654.2 
+Arts and Entertainment,2025,M09,September,2740.6 
+Arts and Entertainment,2025,M08,August,2966.8 
+Arts and Entertainment,2025,M07,July,3035.6 
+Arts and Entertainment,2025,M06,June,2979.4 
+Arts and Entertainment,2025,M05,May,2772.7 
+Arts and Entertainment,2025,M04,April,2609.9 
+Arts and Entertainment,2025,M03,March,2504.3 
+Arts and Entertainment,2025,M02,February,2442.1 
+Arts and Entertainment,2025,M01,January,2417.5 
+Arts and Entertainment,2024,M12,December,2495.9 
+Arts and Entertainment,2024,M11,November,2499.5 
+Arts and Entertainment,2024,M10,October,2590.9 
+Arts and Entertainment,2024,M09,September,2660.0 
+Arts and Entertainment,2024,M08,August,2893.0 
+Arts and Entertainment,2024,M07,July,2964.5 
+Arts and Entertainment,2024,M06,June,2905.1 
+Arts and Entertainment,2024,M05,May,2699.2 
+Arts and Entertainment,2024,M04,April,2545.9 
+Arts and Entertainment,2024,M03,March,2441.0 
+Arts and Entertainment,2024,M02,February,2359.7 
+Arts and Entertainment,2024,M01,January,2337.3 
+Arts and Entertainment,2023,M12,December,2416.3 
+Arts and Entertainment,2023,M11,November,2407.3 
+Arts and Entertainment,2023,M10,October,2522.1 
+Arts and Entertainment,2023,M09,September,2565.9 
+Arts and Entertainment,2023,M08,August,2790.2 
+Arts and Entertainment,2023,M07,July,2858.3 
+Arts and Entertainment,2023,M06,June,2814.7 
+Arts and Entertainment,2023,M05,May,2564.0 
+Arts and Entertainment,2023,M04,April,2430.1 
+Arts and Entertainment,2023,M03,March,2292.8 
+Arts and Entertainment,2023,M02,February,2222.3 
+Arts and Entertainment,2023,M01,January,2174.1 
+Arts and Entertainment,2022,M12,December,2269.5 
+Arts and Entertainment,2022,M11,November,2273.1 
+Arts and Entertainment,2022,M10,October,2350.8 
+Arts and Entertainment,2022,M09,September,2416.0 
+Arts and Entertainment,2022,M08,August,2601.0 
+Arts and Entertainment,2022,M07,July,2664.4 
+Arts and Entertainment,2022,M06,June,2588.5 
+Arts and Entertainment,2022,M05,May,2353.2 
+Arts and Entertainment,2022,M04,April,2208.9 
+Arts and Entertainment,2022,M03,March,2083.0 
+Arts and Entertainment,2022,M02,February,2013.6 
+Arts and Entertainment,2022,M01,January,1954.4 
+Arts and Entertainment,2021,M12,December,2051.4 
+Arts and Entertainment,2021,M11,November,2062.3 
+Arts and Entertainment,2021,M10,October,2110.0 
+Arts and Entertainment,2021,M09,September,2155.2 
+Arts and Entertainment,2021,M08,August,2324.2 
+Arts and Entertainment,2021,M07,July,2333.3 
+Arts and Entertainment,2021,M06,June,2223.3 
+Arts and Entertainment,2021,M05,May,1979.1 
+Arts and Entertainment,2021,M04,April,1808.5 
+Arts and Entertainment,2021,M03,March,1646.7 
+Arts and Entertainment,2021,M02,February,1556.6 
+Arts and Entertainment,2021,M01,January,1509.5 
+Arts and Entertainment,2020,M12,December,1583.5 
+Arts and Entertainment,2020,M11,November,1678.9 
+Arts and Entertainment,2020,M10,October,1737.1 
+Arts and Entertainment,2020,M09,September,1745.7 
+Arts and Entertainment,2020,M08,August,1825.8 
+Arts and Entertainment,2020,M07,July,1855.7 
+Arts and Entertainment,2020,M06,June,1693.1 
+Arts and Entertainment,2020,M05,May,1257.2 
+Arts and Entertainment,2020,M04,April,1140.6 
+Arts and Entertainment,2020,M03,March,2244.7 
+Arts and Entertainment,2020,M02,February,2270.4 
+Arts and Entertainment,2020,M01,January,2245.9 
+Arts and Entertainment,2019,M12,December,2319.9 
+Arts and Entertainment,2019,M11,November,2305.2 
+Arts and Entertainment,2019,M10,October,2416.9 
+Arts and Entertainment,2019,M09,September,2489.5 
+Arts and Entertainment,2019,M08,August,2716.2 
+Arts and Entertainment,2019,M07,July,2785.8 
+Arts and Entertainment,2019,M06,June,2717.5 
+Arts and Entertainment,2019,M05,May,2501.0 
+Arts and Entertainment,2019,M04,April,2370.9 
+Arts and Entertainment,2019,M03,March,2263.8 
+Arts and Entertainment,2019,M02,February,2192.7 
+Arts and Entertainment,2019,M01,January,2163.1 
+Arts and Entertainment,2018,M12,December,2237.2 
+Arts and Entertainment,2018,M11,November,2237.1 
+Arts and Entertainment,2018,M10,October,2371.7 
+Arts and Entertainment,2018,M09,September,2433.7 
+Arts and Entertainment,2018,M08,August,2682.7 
+Arts and Entertainment,2018,M07,July,2750.3 
+Arts and Entertainment,2018,M06,June,2691.8 
+Arts and Entertainment,2018,M05,May,2454.2 
+Arts and Entertainment,2018,M04,April,2307.5 
+Arts and Entertainment,2018,M03,March,2195.9 
+Arts and Entertainment,2018,M02,February,2131.4 
+Arts and Entertainment,2018,M01,January,2096.2 
+Arts and Entertainment,2017,M12,December,2195.4 
+Arts and Entertainment,2017,M11,November,2191.3 
+Arts and Entertainment,2017,M10,October,2315.9 
+Arts and Entertainment,2017,M09,September,2392.2 
+Arts and Entertainment,2017,M08,August,2647.9 
+Arts and Entertainment,2017,M07,July,2711.1 
+Arts and Entertainment,2017,M06,June,2650.6 
+Arts and Entertainment,2017,M05,May,2408.6 
+Arts and Entertainment,2017,M04,April,2267.0 
+Arts and Entertainment,2017,M03,March,2120.3 
+Arts and Entertainment,2017,M02,February,2069.3 
+Arts and Entertainment,2017,M01,January,2029.0 
+Arts and Entertainment,2016,M12,December,2099.9 
+Arts and Entertainment,2016,M11,November,2137.4 
+Arts and Entertainment,2016,M10,October,2227.0 
+Arts and Entertainment,2016,M09,September,2324.2 
+Arts and Entertainment,2016,M08,August,2557.9 
+Arts and Entertainment,2016,M07,July,2621.8 
+Arts and Entertainment,2016,M06,June,2550.1 
+Arts and Entertainment,2016,M05,May,2311.8 
+Arts and Entertainment,2016,M04,April,2180.7 
+Arts and Entertainment,2016,M03,March,2067.8 
+Arts and Entertainment,2016,M02,February,1988.4 
+Arts and Entertainment,2016,M01,January,1951.2 
+Health Care and Social Assistance,2025,M12,December,23671.5 
+Health Care and Social Assistance,2025,M11,November,23635.0 
+Health Care and Social Assistance,2025,M10,October,23547.2 
+Health Care and Social Assistance,2025,M09,September,23405.5 
+Health Care and Social Assistance,2025,M08,August,23392.6 
+Health Care and Social Assistance,2025,M07,July,23349.8 
+Health Care and Social Assistance,2025,M06,June,23266.9 
+Health Care and Social Assistance,2025,M05,May,23188.4 
+Health Care and Social Assistance,2025,M04,April,23107.3 
+Health Care and Social Assistance,2025,M03,March,23037.3 
+Health Care and Social Assistance,2025,M02,February,22979.7 
+Health Care and Social Assistance,2025,M01,January,22893.8 
+Health Care and Social Assistance,2024,M12,December,22995.8 
+Health Care and Social Assistance,2024,M11,November,22926.2 
+Health Care and Social Assistance,2024,M10,October,22813.6 
+Health Care and Social Assistance,2024,M09,September,22642.9 
+Health Care and Social Assistance,2024,M08,August,22596.0 
+Health Care and Social Assistance,2024,M07,July,22530.7 
+Health Care and Social Assistance,2024,M06,June,22482.5 
+Health Care and Social Assistance,2024,M05,May,22394.8 
+Health Care and Social Assistance,2024,M04,April,22312.5 
+Health Care and Social Assistance,2024,M03,March,22237.9 
+Health Care and Social Assistance,2024,M02,February,22161.5 
+Health Care and Social Assistance,2024,M01,January,22024.8 
+Health Care and Social Assistance,2023,M12,December,22110.3 
+Health Care and Social Assistance,2023,M11,November,22041.8 
+Health Care and Social Assistance,2023,M10,October,21899.7 
+Health Care and Social Assistance,2023,M09,September,21730.2 
+Health Care and Social Assistance,2023,M08,August,21671.2 
+Health Care and Social Assistance,2023,M07,July,21564.7 
+Health Care and Social Assistance,2023,M06,June,21465.1 
+Health Care and Social Assistance,2023,M05,May,21361.9 
+Health Care and Social Assistance,2023,M04,April,21262.3 
+Health Care and Social Assistance,2023,M03,March,21201.7 
+Health Care and Social Assistance,2023,M02,February,21139.8 
+Health Care and Social Assistance,2023,M01,January,21032.6 
+Health Care and Social Assistance,2022,M12,December,21095.9 
+Health Care and Social Assistance,2022,M11,November,21031.1 
+Health Care and Social Assistance,2022,M10,October,20919.5 
+Health Care and Social Assistance,2022,M09,September,20737.7 
+Health Care and Social Assistance,2022,M08,August,20679.2 
+Health Care and Social Assistance,2022,M07,July,20603.0 
+Health Care and Social Assistance,2022,M06,June,20515.1 
+Health Care and Social Assistance,2022,M05,May,20417.7 
+Health Care and Social Assistance,2022,M04,April,20350.6 
+Health Care and Social Assistance,2022,M03,March,20277.5 
+Health Care and Social Assistance,2022,M02,February,20225.8 
+Health Care and Social Assistance,2022,M01,January,20089.2 
+Health Care and Social Assistance,2021,M12,December,20256.8 
+Health Care and Social Assistance,2021,M11,November,20246.8 
+Health Care and Social Assistance,2021,M10,October,20184.8 
+Health Care and Social Assistance,2021,M09,September,20057.4 
+Health Care and Social Assistance,2021,M08,August,20070.1 
+Health Care and Social Assistance,2021,M07,July,20072.5 
+Health Care and Social Assistance,2021,M06,June,20061.7 
+Health Care and Social Assistance,2021,M05,May,20063.3 
+Health Care and Social Assistance,2021,M04,April,20038.1 
+Health Care and Social Assistance,2021,M03,March,19983.8 
+Health Care and Social Assistance,2021,M02,February,19908.5 
+Health Care and Social Assistance,2021,M01,January,19837.7 
+Health Care and Social Assistance,2020,M12,December,20045.0 
+Health Care and Social Assistance,2020,M11,November,19997.7 
+Health Care and Social Assistance,2020,M10,October,19924.6 
+Health Care and Social Assistance,2020,M09,September,19744.1 
+Health Care and Social Assistance,2020,M08,August,19638.6 
+Health Care and Social Assistance,2020,M07,July,19509.2 
+Health Care and Social Assistance,2020,M06,June,19337.2 
+Health Care and Social Assistance,2020,M05,May,18859.6 
+Health Care and Social Assistance,2020,M04,April,18470.8 
+Health Care and Social Assistance,2020,M03,March,20621.0 
+Health Care and Social Assistance,2020,M02,February,20740.5 
+Health Care and Social Assistance,2020,M01,January,20667.2 
+Health Care and Social Assistance,2019,M12,December,20744.9 
+Health Care and Social Assistance,2019,M11,November,20708.4 
+Health Care and Social Assistance,2019,M10,October,20626.5 
+Health Care and Social Assistance,2019,M09,September,20507.6 
+Health Care and Social Assistance,2019,M08,August,20500.0 
+Health Care and Social Assistance,2019,M07,July,20408.7 
+Health Care and Social Assistance,2019,M06,June,20397.0 
+Health Care and Social Assistance,2019,M05,May,20354.4 
+Health Care and Social Assistance,2019,M04,April,20301.0 
+Health Care and Social Assistance,2019,M03,March,20233.9 
+Health Care and Social Assistance,2019,M02,February,20166.3 
+Health Care and Social Assistance,2019,M01,January,20104.4 
+Health Care and Social Assistance,2018,M12,December,20200.0 
+Health Care and Social Assistance,2018,M11,November,20131.9 
+Health Care and Social Assistance,2018,M10,October,20087.1 
+Health Care and Social Assistance,2018,M09,September,19963.7 
+Health Care and Social Assistance,2018,M08,August,19967.5 
+Health Care and Social Assistance,2018,M07,July,19891.5 
+Health Care and Social Assistance,2018,M06,June,19906.7 
+Health Care and Social Assistance,2018,M05,May,19883.2 
+Health Care and Social Assistance,2018,M04,April,19822.8 
+Health Care and Social Assistance,2018,M03,March,19790.1 
+Health Care and Social Assistance,2018,M02,February,19753.0 
+Health Care and Social Assistance,2018,M01,January,19673.9 
+Health Care and Social Assistance,2017,M12,December,19754.1 
+Health Care and Social Assistance,2017,M11,November,19718.7 
+Health Care and Social Assistance,2017,M10,October,19666.9 
+Health Care and Social Assistance,2017,M09,September,19557.6 
+Health Care and Social Assistance,2017,M08,August,19576.4 
+Health Care and Social Assistance,2017,M07,July,19538.4 
+Health Care and Social Assistance,2017,M06,June,19534.4 
+Health Care and Social Assistance,2017,M05,May,19484.7 
+Health Care and Social Assistance,2017,M04,April,19429.4 
+Health Care and Social Assistance,2017,M03,March,19365.9 
+Health Care and Social Assistance,2017,M02,February,19337.1 
+Health Care and Social Assistance,2017,M01,January,19271.7 
+Health Care and Social Assistance,2016,M12,December,19354.3 
+Health Care and Social Assistance,2016,M11,November,19317.5 
+Health Care and Social Assistance,2016,M10,October,19259.5 
+Health Care and Social Assistance,2016,M09,September,19143.3 
+Health Care and Social Assistance,2016,M08,August,19130.0 
+Health Care and Social Assistance,2016,M07,July,19066.8 
+Health Care and Social Assistance,2016,M06,June,19062.6 
+Health Care and Social Assistance,2016,M05,May,19019.4 
+Health Care and Social Assistance,2016,M04,April,18950.4 
+Health Care and Social Assistance,2016,M03,March,18892.8 
+Health Care and Social Assistance,2016,M02,February,18839.8 
+Health Care and Social Assistance,2016,M01,January,18789.8 
+Finance and Insurance,2015,M12,December,6094.1 
+Finance and Insurance,2015,M11,November,6083.4 
+Finance and Insurance,2015,M10,October,6063.0 
+Finance and Insurance,2015,M09,September,6045.1 
+Finance and Insurance,2015,M08,August,6066.7 
+Finance and Insurance,2015,M07,July,6069.3 
+Finance and Insurance,2015,M06,June,6045.6 
+Finance and Insurance,2015,M05,May,6004.0 
+Finance and Insurance,2015,M04,April,5989.4 
+Finance and Insurance,2015,M03,March,5992.3 
+Finance and Insurance,2015,M02,February,5984.0 
+Finance and Insurance,2015,M01,January,5981.1 
+Finance and Insurance,2014,M12,December,5988.9 
+Finance and Insurance,2014,M11,November,5979.4 
+Finance and Insurance,2014,M10,October,5956.8 
+Finance and Insurance,2014,M09,September,5944.0 
+Finance and Insurance,2014,M08,August,5956.9 
+Finance and Insurance,2014,M07,July,5952.8 
+Finance and Insurance,2014,M06,June,5931.5 
+Finance and Insurance,2014,M05,May,5895.5 
+Finance and Insurance,2014,M04,April,5887.7 
+Finance and Insurance,2014,M03,March,5894.9 
+Finance and Insurance,2014,M02,February,5896.7 
+Finance and Insurance,2014,M01,January,5885.3 
+Finance and Insurance,2013,M12,December,5917.5 
+Finance and Insurance,2013,M11,November,5905.8 
+Finance and Insurance,2013,M10,October,5898.9 
+Finance and Insurance,2013,M09,September,5887.6 
+Finance and Insurance,2013,M08,August,5909.6 
+Finance and Insurance,2013,M07,July,5921.1 
+Finance and Insurance,2013,M06,June,5900.1 
+Finance and Insurance,2013,M05,May,5868.4 
+Finance and Insurance,2013,M04,April,5860.8 
+Finance and Insurance,2013,M03,March,5856.6 
+Finance and Insurance,2013,M02,February,5855.7 
+Finance and Insurance,2013,M01,January,5850.0 
+Finance and Insurance,2012,M12,December,5874.2 
+Finance and Insurance,2012,M11,November,5858.5 
+Finance and Insurance,2012,M10,October,5844.5 
+Finance and Insurance,2012,M09,September,5829.2 
+Finance and Insurance,2012,M08,August,5844.3 
+Finance and Insurance,2012,M07,July,5844.3 
+Finance and Insurance,2012,M06,June,5838.3 
+Finance and Insurance,2012,M05,May,5810.9 
+Finance and Insurance,2012,M04,April,5805.5 
+Finance and Insurance,2012,M03,March,5812.2 
+Finance and Insurance,2012,M02,February,5793.6 
+Finance and Insurance,2012,M01,January,5784.0 
+Finance and Insurance,2011,M12,December,5808.8 
+Finance and Insurance,2011,M11,November,5790.8 
+Finance and Insurance,2011,M10,October,5774.5 
+Finance and Insurance,2011,M09,September,5761.2 
+Finance and Insurance,2011,M08,August,5780.5 
+Finance and Insurance,2011,M07,July,5787.5 
+Finance and Insurance,2011,M06,June,5780.0 
+Finance and Insurance,2011,M05,May,5757.6 
+Finance and Insurance,2011,M04,April,5740.5 
+Finance and Insurance,2011,M03,March,5749.5 
+Finance and Insurance,2011,M02,February,5747.8 
+Finance and Insurance,2011,M01,January,5749.1 
+Finance and Insurance,2010,M12,December,5771.3 
+Finance and Insurance,2010,M11,November,5765.9 
+Finance and Insurance,2010,M10,October,5759.4 
+Finance and Insurance,2010,M09,September,5749.0 
+Finance and Insurance,2010,M08,August,5757.7 
+Finance and Insurance,2010,M07,July,5769.5 
+Finance and Insurance,2010,M06,June,5765.9 
+Finance and Insurance,2010,M05,May,5750.2 
+Finance and Insurance,2010,M04,April,5752.0 
+Finance and Insurance,2010,M03,March,5757.8 
+Finance and Insurance,2010,M02,February,5765.4 
+Finance and Insurance,2010,M01,January,5767.9 
+Finance and Insurance,2009,M12,December,5797.6 
+Finance and Insurance,2009,M11,November,5792.0 
+Finance and Insurance,2009,M10,October,5784.9 
+Finance and Insurance,2009,M09,September,5785.2 
+Finance and Insurance,2009,M08,August,5811.2 
+Finance and Insurance,2009,M07,July,5838.3 
+Finance and Insurance,2009,M06,June,5846.9 
+Finance and Insurance,2009,M05,May,5844.3 
+Finance and Insurance,2009,M04,April,5859.8 
+Finance and Insurance,2009,M03,March,5899.5 
+Finance and Insurance,2009,M02,February,5920.6 
+Finance and Insurance,2009,M01,January,5946.3 
+Finance and Insurance,2008,M12,December,5993.5 
+Finance and Insurance,2008,M11,November,6011.6 
+Finance and Insurance,2008,M10,October,6034.1 
+Finance and Insurance,2008,M09,September,6045.8 
+Finance and Insurance,2008,M08,August,6085.4 
+Finance and Insurance,2008,M07,July,6104.8 
+Finance and Insurance,2008,M06,June,6106.4 
+Finance and Insurance,2008,M05,May,6098.7 
+Finance and Insurance,2008,M04,April,6105.3 
+Finance and Insurance,2008,M03,March,6115.4 
+Finance and Insurance,2008,M02,February,6112.5 
+Finance and Insurance,2008,M01,January,6101.9 
+Finance and Insurance,2007,M12,December,6132.2 
+Finance and Insurance,2007,M11,November,6132.9 
+Finance and Insurance,2007,M10,October,6138.0 
+Finance and Insurance,2007,M09,September,6143.0 
+Finance and Insurance,2007,M08,August,6183.7 
+Finance and Insurance,2007,M07,July,6219.8 
+Finance and Insurance,2007,M06,June,6214.0 
+Finance and Insurance,2007,M05,May,6188.8 
+Finance and Insurance,2007,M04,April,6179.8 
+Finance and Insurance,2007,M03,March,6207.5 
+Finance and Insurance,2007,M02,February,6212.8 
+Finance and Insurance,2007,M01,January,6196.8 
+Finance and Insurance,2006,M12,December,6222.1 
+Finance and Insurance,2006,M11,November,6216.2 
+Finance and Insurance,2006,M10,October,6211.6 
+Finance and Insurance,2006,M09,September,6205.8 
+Finance and Insurance,2006,M08,August,6208.4 
+Finance and Insurance,2006,M07,July,6215.4 
+Finance and Insurance,2006,M06,June,6203.6 
+Finance and Insurance,2006,M05,May,6190.8 
+Finance and Insurance,2006,M04,April,6188.7 
+Finance and Insurance,2006,M03,March,6183.6 
+Finance and Insurance,2006,M02,February,6158.3 
+Finance and Insurance,2006,M01,January,6123.3 
+Arts and Entertainment,2015,M12,December,2030.6 
+Arts and Entertainment,2015,M11,November,2046.5 
+Arts and Entertainment,2015,M10,October,2151.3 
+Arts and Entertainment,2015,M09,September,2241.9 
+Arts and Entertainment,2015,M08,August,2442.8 
+Arts and Entertainment,2015,M07,July,2499.4 
+Arts and Entertainment,2015,M06,June,2443.3 
+Arts and Entertainment,2015,M05,May,2262.9 
+Arts and Entertainment,2015,M04,April,2090.0 
+Arts and Entertainment,2015,M03,March,1982.2 
+Arts and Entertainment,2015,M02,February,1916.4 
+Arts and Entertainment,2015,M01,January,1889.9 
+Arts and Entertainment,2014,M12,December,1966.4 
+Arts and Entertainment,2014,M11,November,1977.4 
+Arts and Entertainment,2014,M10,October,2087.6 
+Arts and Entertainment,2014,M09,September,2159.7 
+Arts and Entertainment,2014,M08,August,2367.1 
+Arts and Entertainment,2014,M07,July,2428.3 
+Arts and Entertainment,2014,M06,June,2376.5 
+Arts and Entertainment,2014,M05,May,2187.4 
+Arts and Entertainment,2014,M04,April,2036.5 
+Arts and Entertainment,2014,M03,March,1927.5 
+Arts and Entertainment,2014,M02,February,1873.8 
+Arts and Entertainment,2014,M01,January,1848.8 
+Arts and Entertainment,2013,M12,December,1907.2 
+Arts and Entertainment,2013,M11,November,1907.7 
+Arts and Entertainment,2013,M10,October,2006.3 
+Arts and Entertainment,2013,M09,September,2084.4 
+Arts and Entertainment,2013,M08,August,2296.2 
+Arts and Entertainment,2013,M07,July,2341.3 
+Arts and Entertainment,2013,M06,June,2301.2 
+Arts and Entertainment,2013,M05,May,2101.7 
+Arts and Entertainment,2013,M04,April,1969.0 
+Arts and Entertainment,2013,M03,March,1875.1 
+Arts and Entertainment,2013,M02,February,1797.8 
+Arts and Entertainment,2013,M01,January,1768.6 
+Arts and Entertainment,2012,M12,December,1833.3 
+Arts and Entertainment,2012,M11,November,1836.4 
+Arts and Entertainment,2012,M10,October,1939.6 
+Arts and Entertainment,2012,M09,September,2037.8 
+Arts and Entertainment,2012,M08,August,2245.7 
+Arts and Entertainment,2012,M07,July,2270.8 
+Arts and Entertainment,2012,M06,June,2213.7 
+Arts and Entertainment,2012,M05,May,2028.9 
+Arts and Entertainment,2012,M04,April,1916.6 
+Arts and Entertainment,2012,M03,March,1828.0 
+Arts and Entertainment,2012,M02,February,1749.1 
+Arts and Entertainment,2012,M01,January,1723.1 
+Arts and Entertainment,2011,M12,December,1769.9 
+Arts and Entertainment,2011,M11,November,1781.8 
+Arts and Entertainment,2011,M10,October,1888.7 
+Arts and Entertainment,2011,M09,September,2007.7 
+Arts and Entertainment,2011,M08,August,2187.9 
+Arts and Entertainment,2011,M07,July,2230.7 
+Arts and Entertainment,2011,M06,June,2171.7 
+Arts and Entertainment,2011,M05,May,1977.8 
+Arts and Entertainment,2011,M04,April,1879.9 
+Arts and Entertainment,2011,M03,March,1763.1 
+Arts and Entertainment,2011,M02,February,1704.8 
+Arts and Entertainment,2011,M01,January,1665.2 
+Arts and Entertainment,2010,M12,December,1746.8 
+Arts and Entertainment,2010,M11,November,1758.1 
+Arts and Entertainment,2010,M10,October,1870.5 
+Arts and Entertainment,2010,M09,September,2020.9 
+Arts and Entertainment,2010,M08,August,2190.8 
+Arts and Entertainment,2010,M07,July,2240.1 
+Arts and Entertainment,2010,M06,June,2172.6 
+Arts and Entertainment,2010,M05,May,1983.8 
+Arts and Entertainment,2010,M04,April,1865.4 
+Arts and Entertainment,2010,M03,March,1740.3 
+Arts and Entertainment,2010,M02,February,1695.2 
+Arts and Entertainment,2010,M01,January,1674.8 
+Arts and Entertainment,2009,M12,December,1741.3 
+Arts and Entertainment,2009,M11,November,1757.8 
+Arts and Entertainment,2009,M10,October,1865.1 
+Arts and Entertainment,2009,M09,September,1993.8 
+Arts and Entertainment,2009,M08,August,2160.8 
+Arts and Entertainment,2009,M07,July,2208.5 
+Arts and Entertainment,2009,M06,June,2140.9 
+Arts and Entertainment,2009,M05,May,1993.0 
+Arts and Entertainment,2009,M04,April,1865.7 
+Arts and Entertainment,2009,M03,March,1778.0 
+Arts and Entertainment,2009,M02,February,1746.0 
+Arts and Entertainment,2009,M01,January,1734.8 
+Arts and Entertainment,2008,M12,December,1801.4 
+Arts and Entertainment,2008,M11,November,1802.3 
+Arts and Entertainment,2008,M10,October,1911.2 
+Arts and Entertainment,2008,M09,September,2009.4 
+Arts and Entertainment,2008,M08,August,2227.5 
+Arts and Entertainment,2008,M07,July,2269.6 
+Arts and Entertainment,2008,M06,June,2228.4 
+Arts and Entertainment,2008,M05,May,2060.4 
+Arts and Entertainment,2008,M04,April,1937.1 
+Arts and Entertainment,2008,M03,March,1837.2 
+Arts and Entertainment,2008,M02,February,1788.7 
+Arts and Entertainment,2008,M01,January,1767.9 
+Arts and Entertainment,2007,M12,December,1840.7 
+Arts and Entertainment,2007,M11,November,1842.8 
+Arts and Entertainment,2007,M10,October,1941.0 
+Arts and Entertainment,2007,M09,September,2032.3 
+Arts and Entertainment,2007,M08,August,2224.6 
+Arts and Entertainment,2007,M07,July,2266.0 
+Arts and Entertainment,2007,M06,June,2225.4 
+Arts and Entertainment,2007,M05,May,2049.1 
+Arts and Entertainment,2007,M04,April,1906.0 
+Arts and Entertainment,2007,M03,March,1804.2 
+Arts and Entertainment,2007,M02,February,1760.6 
+Arts and Entertainment,2007,M01,January,1737.3 
+Arts and Entertainment,2006,M12,December,1811.2 
+Arts and Entertainment,2006,M11,November,1809.4 
+Arts and Entertainment,2006,M10,October,1901.5 
+Arts and Entertainment,2006,M09,September,2002.1 
+Arts and Entertainment,2006,M08,August,2203.1 
+Arts and Entertainment,2006,M07,July,2242.1 
+Arts and Entertainment,2006,M06,June,2174.2 
+Arts and Entertainment,2006,M05,May,2000.6 
+Arts and Entertainment,2006,M04,April,1873.7 
+Arts and Entertainment,2006,M03,March,1747.2 
+Arts and Entertainment,2006,M02,February,1699.1 
+Arts and Entertainment,2006,M01,January,1678.1 
+Health Care and Social Assistance,2015,M12,December,18867.3 
+Health Care and Social Assistance,2015,M11,November,18824.3 
+Health Care and Social Assistance,2015,M10,October,18767.3 
+Health Care and Social Assistance,2015,M09,September,18637.0 
+Health Care and Social Assistance,2015,M08,August,18602.1 
+Health Care and Social Assistance,2015,M07,July,18547.4 
+Health Care and Social Assistance,2015,M06,June,18546.3 
+Health Care and Social Assistance,2015,M05,May,18527.0 
+Health Care and Social Assistance,2015,M04,April,18452.6 
+Health Care and Social Assistance,2015,M03,March,18358.1 
+Health Care and Social Assistance,2015,M02,February,18296.0 
+Health Care and Social Assistance,2015,M01,January,18263.1 
+Health Care and Social Assistance,2014,M12,December,18309.7 
+Health Care and Social Assistance,2014,M11,November,18257.7 
+Health Care and Social Assistance,2014,M10,October,18183.9 
+Health Care and Social Assistance,2014,M09,September,18078.0 
+Health Care and Social Assistance,2014,M08,August,18055.4 
+Health Care and Social Assistance,2014,M07,July,17987.2 
+Health Care and Social Assistance,2014,M06,June,17995.5 
+Health Care and Social Assistance,2014,M05,May,17991.6 
+Health Care and Social Assistance,2014,M04,April,17911.5 
+Health Care and Social Assistance,2014,M03,March,17882.6 
+Health Care and Social Assistance,2014,M02,February,17817.6 
+Health Care and Social Assistance,2014,M01,January,17795.1 
+Health Care and Social Assistance,2013,M12,December,17888.6 
+Health Care and Social Assistance,2013,M11,November,17877.1 
+Health Care and Social Assistance,2013,M10,October,17824.2 
+Health Care and Social Assistance,2013,M09,September,17754.5 
+Health Care and Social Assistance,2013,M08,August,17743.6 
+Health Care and Social Assistance,2013,M07,July,17667.4 
+Health Care and Social Assistance,2013,M06,June,17732.6 
+Health Care and Social Assistance,2013,M05,May,17737.0 
+Health Care and Social Assistance,2013,M04,April,17712.6 
+Health Care and Social Assistance,2013,M03,March,17657.6 
+Health Care and Social Assistance,2013,M02,February,17612.9 
+Health Care and Social Assistance,2013,M01,January,17565.0 
+Health Care and Social Assistance,2012,M12,December,17663.4 
+Health Care and Social Assistance,2012,M11,November,17598.2 
+Health Care and Social Assistance,2012,M10,October,17564.6 
+Health Care and Social Assistance,2012,M09,September,17466.5 
+Health Care and Social Assistance,2012,M08,August,17427.1 
+Health Care and Social Assistance,2012,M07,July,17385.4 
+Health Care and Social Assistance,2012,M06,June,17412.4 
+Health Care and Social Assistance,2012,M05,May,17415.1 
+Health Care and Social Assistance,2012,M04,April,17366.2 
+Health Care and Social Assistance,2012,M03,March,17339.3 
+Health Care and Social Assistance,2012,M02,February,17283.3 
+Health Care and Social Assistance,2012,M01,January,17215.3 
+Health Care and Social Assistance,2011,M12,December,17243.2 
+Health Care and Social Assistance,2011,M11,November,17245.6 
+Health Care and Social Assistance,2011,M10,October,17207.0 
+Health Care and Social Assistance,2011,M09,September,17123.2 
+Health Care and Social Assistance,2011,M08,August,17085.4 
+Health Care and Social Assistance,2011,M07,July,17046.6 
+Health Care and Social Assistance,2011,M06,June,17062.5 
+Health Care and Social Assistance,2011,M05,May,17044.4 
+Health Care and Social Assistance,2011,M04,April,17010.7 
+Health Care and Social Assistance,2011,M03,March,16959.9 
+Health Care and Social Assistance,2011,M02,February,16902.1 
+Health Care and Social Assistance,2011,M01,January,16891.9 
+Health Care and Social Assistance,2010,M12,December,16978.3 
+Health Care and Social Assistance,2010,M11,November,16970.5 
+Health Care and Social Assistance,2010,M10,October,16917.5 
+Health Care and Social Assistance,2010,M09,September,16835.7 
+Health Care and Social Assistance,2010,M08,August,16822.9 
+Health Care and Social Assistance,2010,M07,July,16795.7 
+Health Care and Social Assistance,2010,M06,June,16811.4 
+Health Care and Social Assistance,2010,M05,May,16807.7 
+Health Care and Social Assistance,2010,M04,April,16781.6 
+Health Care and Social Assistance,2010,M03,March,16757.0 
+Health Care and Social Assistance,2010,M02,February,16688.1 
+Health Care and Social Assistance,2010,M01,January,16673.6 
+Health Care and Social Assistance,2009,M12,December,16746.0 
+Health Care and Social Assistance,2009,M11,November,16718.9 
+Health Care and Social Assistance,2009,M10,October,16671.3 
+Health Care and Social Assistance,2009,M09,September,16588.0 
+Health Care and Social Assistance,2009,M08,August,16562.2 
+Health Care and Social Assistance,2009,M07,July,16528.9 
+Health Care and Social Assistance,2009,M06,June,16533.1 
+Health Care and Social Assistance,2009,M05,May,16516.3 
+Health Care and Social Assistance,2009,M04,April,16453.5 
+Health Care and Social Assistance,2009,M03,March,16422.9 
+Health Care and Social Assistance,2009,M02,February,16380.3 
+Health Care and Social Assistance,2009,M01,January,16356.9 
+Health Care and Social Assistance,2008,M12,December,16418.2 
+Health Care and Social Assistance,2008,M11,November,16380.0 
+Health Care and Social Assistance,2008,M10,October,16327.1 
+Health Care and Social Assistance,2008,M09,September,16243.1 
+Health Care and Social Assistance,2008,M08,August,16231.0 
+Health Care and Social Assistance,2008,M07,July,16184.6 
+Health Care and Social Assistance,2008,M06,June,16194.7 
+Health Care and Social Assistance,2008,M05,May,16167.3 
+Health Care and Social Assistance,2008,M04,April,16112.4 
+Health Care and Social Assistance,2008,M03,March,16055.0 
+Health Care and Social Assistance,2008,M02,February,15993.0 
+Health Care and Social Assistance,2008,M01,January,15952.5 
+Health Care and Social Assistance,2007,M12,December,15991.9 
+Health Care and Social Assistance,2007,M11,November,15949.1 
+Health Care and Social Assistance,2007,M10,October,15893.1 
+Health Care and Social Assistance,2007,M09,September,15818.5 
+Health Care and Social Assistance,2007,M08,August,15794.5 
+Health Care and Social Assistance,2007,M07,July,15741.3 
+Health Care and Social Assistance,2007,M06,June,15758.0 
+Health Care and Social Assistance,2007,M05,May,15696.3 
+Health Care and Social Assistance,2007,M04,April,15636.4 
+Health Care and Social Assistance,2007,M03,March,15569.0 
+Health Care and Social Assistance,2007,M02,February,15505.3 
+Health Care and Social Assistance,2007,M01,January,15460.0 
+Health Care and Social Assistance,2006,M12,December,15498.9 
+Health Care and Social Assistance,2006,M11,November,15449.9 
+Health Care and Social Assistance,2006,M10,October,15385.2 
+Health Care and Social Assistance,2006,M09,September,15303.7 
+Health Care and Social Assistance,2006,M08,August,15274.8 
+Health Care and Social Assistance,2006,M07,July,15240.4 
+Health Care and Social Assistance,2006,M06,June,15267.1 
+Health Care and Social Assistance,2006,M05,May,15216.1 
+Health Care and Social Assistance,2006,M04,April,15168.4 
+Health Care and Social Assistance,2006,M03,March,15132.5 
+Health Care and Social Assistance,2006,M02,February,15070.5 
+Health Care and Social Assistance,2006,M01,January,15030.4 
