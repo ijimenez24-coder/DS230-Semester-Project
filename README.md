@@ -9,13 +9,13 @@ Below you will see a tree structure for this project. You are currently in the R
 
 The tree structure of this project: 
 .
-└── DS230-Semester-Project/
-    ├── .gitignore 
-    ├── README.md
-    ├── DS230SemPro_DataAcqui.ipnyb
-    ├── Data/
-    │   ├── Raw/
-    │   │   └── BLS_Data.txt
-    │   └── Clean/
-    │       └── BLS_Data.csv
-    └── DS230SemPro_FinalAnalysis.ipnyb
+`-- DS230-Semester-Project/
+    |-- .gitignore 
+    |-- README.md
+    |-- DS230SemPro_DataAcqui.ipnyb
+    |-- Data/
+    |   |-- Raw/
+    |   |   `-- BLS_Data.txt
+    |   `-- Cleaned/
+    |       `-- BLS_Data.csv
+    `-- DS230SemPro_FinalAnalysis.ipnyb
